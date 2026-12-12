@@ -47,6 +47,7 @@ Thanks to the contribution from [Sharon Domier](https://twitter.com/SharonDomier
 - [Scripta Sinica | 漢籍全文資料庫計畫](http://hanchi.ihp.sinica.edu.tw/ihp/hanji.htm)
 - [Textref](https://textref.org/)
 - [The Archive of the Grand Secretariat | 內閣大庫檔案](http://archive.ihp.sinica.edu.tw/mctkm2/index.html)
+- [Yikonglu | 一孔录](https://yikonglu.com/en/)
 - [全國漢籍データベース | 日本所藏中文古籍數據庫](http://kanji.zinbun.kyoto-u.ac.jp/kanseki?detail)
 - [史记检索平台(南京师范大学)](http://www.langsphere.com/benji/)
 - [國家圖書館古籍與特藏文獻資源](http://rbook2.ncl.edu.tw/)
