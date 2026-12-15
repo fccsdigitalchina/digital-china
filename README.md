@@ -137,6 +137,8 @@ Thanks to the contribution from [Sharon Domier](https://twitter.com/SharonDomier
 - [Chinese Maritime Customs project | 中国海关近代史研究项目](http://www.bristol.ac.uk/history/customs/)
 - [The International Dunhuang Project: The Silk Road Online](http://idp.bl.uk/)
 - [Warring States Project](http://www.umass.edu/wsp/)
+- [Dream of the Red Chamber Emotional Map | 红楼梦情绪地景图](https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/)
+- [Passage of Meaning | 词渡](https://yuzhang-zhong.github.io/passage-of-meaning/)
 ## Research Units
 - [Academia Sinica Center for Digital Cultures | 中央研究院數位研究中心](https://ascdc.sinica.edu.tw/index.jsp)
 - [Alliance of Digital Humanities Organization](http://adho.org/)
