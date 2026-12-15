@@ -79,6 +79,7 @@ Thanks to the contribution from [Sharon Domier](https://twitter.com/SharonDomier
 - [Buddhist Studies Time Authority Databases (DILA) | 時間規範資料庫（法鼓山）](http://authority.dila.edu.tw/time/)
 - [Chinese and Western Dates Mapping System(Later than Ming Dynasties) | 中西曆對照查詢系統（明清以降）](http://thdl.ntu.edu.tw/datemap/index.php)
 - [中央研究院計算中心兩千年中西曆轉換](https://sinocal.sinica.edu.tw/)
+- [Chinese Calendar & Culture Open Data | 公曆與農曆對照資料（1901–2100）](https://chinesefortunetools.com/data/) — Downloadable Gregorian–lunar date tables based on Hong Kong Observatory data, with source attribution and a data dictionary.
 ### Law
 - [Database of Chinese Judicial Files (Jiangjin Part) | 中國司法檔案數據庫. 江津卷](http://jiangjin.datahistory.cn/pc/)
 - [中国司法案例网](https://anli.court.gov.cn/)
